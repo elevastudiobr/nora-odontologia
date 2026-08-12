@@ -35,17 +35,30 @@ const trustItems = [
 
 export default function TrustBar() {
   return (
-    <section className="border-y border-[#E2E8EC] bg-white">
-      <Container>
+    <section
+      className="
+        mt-2
+        border-y border-[#E2E8EC]
+        bg-white
+
+        lg:mt-0
+      "
+    >
+      <Container className="px-0 sm:px-4">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{
-            duration: 0.7,
+            duration: 0.5,
             ease: "easeOut",
           }}
-          className="grid grid-cols-1 divide-y divide-[#E2E8EC] py-2 sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4"
+          className="
+            grid grid-cols-2
+            divide-x divide-y divide-[#E2E8EC]
+            lg:grid-cols-4
+            lg:divide-y-0
+          "
         >
           {trustItems.map((item, index) => {
             const Icon = item.icon;
@@ -53,26 +66,78 @@ export default function TrustBar() {
             return (
               <motion.div
                 key={item.title}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.4 }}
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
                 transition={{
-                  duration: 0.6,
-                  delay: index * 0.08,
-                  ease: "easeOut",
+                  duration: 0.35,
+                  delay: index * 0.05,
                 }}
-                className="flex items-center gap-4 px-4 py-5 sm:px-6 lg:px-7"
+                className="
+                  flex min-h-[48px] items-center
+                  gap-2
+                  px-3 py-2
+
+                  sm:min-h-[54px]
+                  sm:px-4 sm:py-2.5
+
+                  lg:min-h-[90px]
+                  lg:gap-4
+                  lg:px-7 lg:py-5
+                "
               >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#EAF2F5] text-[#28566F]">
-                  <Icon size={17} strokeWidth={1.5} />
+                {/* ÍCONE */}
+                <div
+                  className="
+                    flex h-6 w-6 shrink-0
+                    items-center justify-center
+                    rounded-full
+                    bg-[#EAF2F5]
+                    text-[#28566F]
+
+                    sm:h-7 sm:w-7
+
+                    lg:h-10 lg:w-10
+                  "
+                >
+                  <Icon
+                    size={12}
+                    strokeWidth={1.6}
+                    className="
+                      sm:h-[13px] sm:w-[13px]
+                      lg:h-[17px] lg:w-[17px]
+                    "
+                  />
                 </div>
 
-                <div>
-                  <h3 className="text-[12px] font-semibold text-[#123B5D]">
+                {/* TEXTO */}
+                <div className="min-w-0">
+                  <h3
+                    className="
+                      text-[8.5px]
+                      font-semibold
+                      leading-[1.2]
+                      text-[#123B5D]
+
+                      sm:text-[9.5px]
+
+                      lg:text-[12px]
+                    "
+                  >
                     {item.title}
                   </h3>
 
-                  <p className="mt-1 text-[10px] leading-4 text-[#7A8791]">
+                  {/* DESCRIÇÃO APENAS DESKTOP */}
+                  <p
+                    className="
+                      hidden
+                      lg:mt-1
+                      lg:block
+                      lg:text-[10px]
+                      lg:leading-4
+                      lg:text-[#7A8791]
+                    "
+                  >
                     {item.description}
                   </p>
                 </div>

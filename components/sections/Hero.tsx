@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { Check } from "lucide-react";
 import { motion } from "framer-motion";
 
 import Container from "../ui/Container";
@@ -10,7 +9,7 @@ import Button from "../ui/Button";
 const fadeUp = {
   initial: {
     opacity: 0,
-    y: 24,
+    y: 18,
   },
   animate: {
     opacity: 1,
@@ -18,30 +17,51 @@ const fadeUp = {
   },
 };
 
+const WHATSAPP_NUMBER = "5519999999999";
+
+const whatsappMessage =
+  "Olá! Conheci a NORA pelo site e gostaria de agendar uma avaliação.";
+
+const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+  whatsappMessage
+)}`;
+
 export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative min-h-[680px] overflow-hidden bg-[#F7F8F6] pt-[82px]"
+      className="
+        relative
+        overflow-hidden
+        bg-[#F7F8F6]
+        pt-[82px]
+      "
     >
       {/* =====================================================
-          IMAGEM — DESKTOP
+          DESKTOP — IMAGEM
       ====================================================== */}
 
       <motion.div
         initial={{
           opacity: 0,
-          scale: 1.04,
+          scale: 1.025,
         }}
         animate={{
           opacity: 1,
           scale: 1,
         }}
         transition={{
-          duration: 1.2,
+          duration: 1,
           ease: "easeOut",
         }}
-        className="absolute inset-y-0 right-0 hidden w-[63%] lg:block"
+        className="
+          absolute
+          inset-y-0
+          right-0
+          hidden
+          w-[59%]
+          lg:block
+        "
       >
         <div className="relative h-full w-full">
           <Image
@@ -49,164 +69,415 @@ export default function Hero() {
             alt="Atendimento odontológico NORA"
             fill
             priority
-            sizes="63vw"
-            className="object-cover object-center"
+            sizes="59vw"
+            className="object-cover object-[58%_center]"
           />
 
-          {/* Integração da imagem com o fundo */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#F7F8F6] via-[#F7F8F6]/65 via-[18%] via-[#F7F8F6]/15 via-[38%] to-transparent" />
+          <div
+            className="
+              absolute
+              inset-0
+              bg-gradient-to-r
+              from-[#F7F8F6]
+              via-[#F7F8F6]/75
+              via-[12%]
+              via-[#F7F8F6]/25
+              via-[35%]
+              to-transparent
+            "
+          />
 
-          <div className="absolute inset-0 bg-gradient-to-b from-[#F7F8F6]/15 via-transparent to-[#F7F8F6]/10" />
+          <div
+            className="
+              absolute
+              inset-0
+              bg-gradient-to-b
+              from-[#F7F8F6]/10
+              via-transparent
+              to-[#F7F8F6]/10
+            "
+          />
         </div>
       </motion.div>
 
       {/* =====================================================
-          CONTEÚDO
+          DESKTOP — CONTEÚDO
       ====================================================== */}
 
-      <Container className="relative z-10">
-        <div className="flex min-h-[598px] items-center">
-          <div className="max-w-[590px] py-16 lg:w-[52%] lg:py-20">
+      <Container className="relative z-10 hidden lg:block">
+        <div className="flex min-h-[520px] items-center">
+          <div className="w-[50%] max-w-[570px] py-12">
 
             {/* TAG */}
+
             <motion.div
               initial={fadeUp.initial}
               animate={fadeUp.animate}
               transition={{
-                duration: 0.7,
-                delay: 0.15,
+                duration: 0.6,
+                delay: 0.1,
                 ease: "easeOut",
               }}
-              className="mb-5 flex items-center gap-2"
+              className="mb-4 flex items-center gap-2"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-[#28566F]" />
 
-              <span className="text-[10px] font-semibold tracking-[0.24em] text-[#64748B]">
+              <span
+                className="
+                  text-[10px]
+                  font-semibold
+                  tracking-[0.24em]
+                  text-[#64748B]
+                "
+              >
                 ODONTOLOGIA CONTEMPORÂNEA
               </span>
             </motion.div>
 
             {/* TÍTULO */}
+
             <motion.h1
               initial={fadeUp.initial}
               animate={fadeUp.animate}
               transition={{
-                duration: 0.8,
-                delay: 0.25,
+                duration: 0.7,
+                delay: 0.18,
                 ease: "easeOut",
               }}
-              className="font-display text-[45px] leading-[1.04] tracking-[-0.025em] text-[#123B5D] sm:text-[57px] lg:text-[68px]"
+              className="
+                font-display
+                text-[60px]
+                leading-[1.02]
+                tracking-[-0.025em]
+                text-[#123B5D]
+                xl:text-[66px]
+              "
             >
               Seu sorriso,
               <br />
               em sua melhor
               <br />
+
               <span className="italic text-[#28566F]">
                 versão.
               </span>
             </motion.h1>
 
             {/* DESCRIÇÃO */}
+
             <motion.p
               initial={fadeUp.initial}
               animate={fadeUp.animate}
               transition={{
-                duration: 0.7,
-                delay: 0.4,
+                duration: 0.6,
+                delay: 0.3,
                 ease: "easeOut",
               }}
-              className="mt-6 max-w-[465px] text-[15px] leading-7 text-[#64748B] sm:text-base"
+              className="
+                mt-4
+                max-w-[445px]
+                text-[15px]
+                leading-6
+                text-[#64748B]
+              "
             >
               Uma experiência odontológica personalizada, unindo tecnologia,
               precisão e cuidado em cada detalhe.
             </motion.p>
 
             {/* BOTÕES */}
+
             <motion.div
               initial={fadeUp.initial}
               animate={fadeUp.animate}
               transition={{
-                duration: 0.7,
-                delay: 0.52,
+                duration: 0.6,
+                delay: 0.42,
                 ease: "easeOut",
               }}
-              className="mt-8 flex flex-col gap-3 sm:flex-row"
+              className="
+                mt-6
+                flex
+                flex-row
+                gap-3
+              "
             >
-              <Button href="#agendamento">
+              <Button href={whatsappUrl}>
                 Agendar avaliação
               </Button>
 
-              <Button href="#clinica" variant="secondary">
+              <Button
+                href="#clinica"
+                variant="secondary"
+              >
                 Conhecer a clínica
               </Button>
-            </motion.div>
-
-            {/* BENEFÍCIOS */}
-            <motion.div
-              initial={fadeUp.initial}
-              animate={fadeUp.animate}
-              transition={{
-                duration: 0.7,
-                delay: 0.65,
-                ease: "easeOut",
-              }}
-              className="mt-8 flex max-w-[520px] flex-wrap gap-x-5 gap-y-3"
-            >
-              {[
-                "Atendimento personalizado",
-                "Tecnologia avançada",
-                "Cuidado em cada detalhe",
-              ].map((item) => (
-                <div
-                  key={item}
-                  className="flex items-center gap-2 text-[11px] text-[#64748B]"
-                >
-                  <Check
-                    size={13}
-                    strokeWidth={2}
-                    className="shrink-0 text-[#28566F]"
-                  />
-
-                  <span>{item}</span>
-                </div>
-              ))}
             </motion.div>
           </div>
         </div>
       </Container>
 
       {/* =====================================================
-          IMAGEM — MOBILE
+          MOBILE — HERO
       ====================================================== */}
 
-      <motion.div
-        initial={{
-          opacity: 0,
-          y: 25,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
-        transition={{
-          duration: 1,
-          delay: 0.45,
-          ease: "easeOut",
-        }}
-        className="relative mt-2 h-[430px] w-full lg:hidden"
+      <div
+        className="
+          relative
+          h-[390px]
+          w-full
+          lg:hidden
+        "
       >
-        <Image
-          src="/images/hero/hero-nora.jpg"
-          alt="Atendimento odontológico NORA"
-          fill
-          sizes="100vw"
-          className="object-cover object-center"
-        />
+        {/* =================================================
+            IMAGEM MOBILE
+        ================================================== */}
 
-        <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#F7F8F6] via-[#F7F8F6]/50 to-transparent" />
+        <motion.div
+          initial={{
+            opacity: 0,
+            scale: 1.025,
+          }}
+          animate={{
+            opacity: 1,
+            scale: 1,
+          }}
+          transition={{
+            duration: 1,
+            ease: "easeOut",
+          }}
+          className="absolute inset-0"
+        >
+          <Image
+            src="/images/hero/hero-nora.jpg"
+            alt="Atendimento odontológico NORA"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[58%_center]"
+          />
 
-        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#F7F8F6]/30 to-transparent" />
-      </motion.div>
+          {/* Camada geral */}
+
+          <div className="absolute inset-0 bg-[#123B5D]/5" />
+
+          {/* Degradê inferior */}
+
+          <div
+            className="
+              absolute
+              inset-x-0
+              bottom-0
+              h-[76%]
+            "
+            style={{
+              background:
+                "linear-gradient(to top, rgba(7,31,49,0.98) 0%, rgba(7,31,49,0.90) 24%, rgba(7,31,49,0.60) 50%, rgba(7,31,49,0.20) 75%, rgba(7,31,49,0) 100%)",
+            }}
+          />
+
+          {/* Degradê lateral */}
+
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(to right, rgba(7,31,49,0.10) 0%, transparent 55%, rgba(7,31,49,0.06) 100%)",
+            }}
+          />
+
+          {/* Degradê superior */}
+
+          <div
+            className="
+              absolute
+              inset-x-0
+              top-0
+              h-12
+            "
+            style={{
+              background:
+                "linear-gradient(to bottom, rgba(247,248,246,0.08), transparent)",
+            }}
+          />
+        </motion.div>
+
+        {/* =================================================
+            CONTEÚDO MOBILE
+        ================================================== */}
+
+        <Container
+          className="
+            relative
+            z-10
+            flex
+            h-full
+            items-end
+            pb-5
+            sm:pb-6
+          "
+        >
+          <div className="w-full">
+
+            {/* TAG */}
+
+            <motion.div
+              initial={{
+                opacity: 0,
+                y: 12,
+              }}
+              animate={{
+                opacity: 1,
+                y: 0,
+              }}
+              transition={{
+                duration: 0.5,
+                delay: 0.12,
+                ease: "easeOut",
+              }}
+              className="mb-2"
+            >
+              <div
+                className="
+                  inline-flex
+                  items-center
+                  gap-1.5
+                  rounded-full
+                  border
+                  border-white/25
+                  bg-[#123B5D]/30
+                  px-2.5
+                  py-1.5
+                  backdrop-blur-md
+                "
+              >
+                <span
+                  className="
+                    h-1.5
+                    w-1.5
+                    shrink-0
+                    rounded-full
+                    bg-[#BBD8E0]
+                  "
+                />
+
+                <span
+                  className="
+                    whitespace-nowrap
+                    text-[7px]
+                    font-semibold
+                    leading-none
+                    tracking-[0.15em]
+                    text-white
+                  "
+                >
+                  ODONTOLOGIA CONTEMPORÂNEA
+                </span>
+              </div>
+            </motion.div>
+
+            {/* TÍTULO */}
+
+            <motion.h1
+              initial={fadeUp.initial}
+              animate={fadeUp.animate}
+              transition={{
+                duration: 0.65,
+                delay: 0.2,
+                ease: "easeOut",
+              }}
+              className="
+                max-w-[320px]
+                font-display
+                text-[35px]
+                leading-[0.98]
+                tracking-[-0.035em]
+                text-white
+
+                sm:max-w-[390px]
+                sm:text-[42px]
+              "
+            >
+              Seu sorriso,
+              <br />
+              em sua melhor
+              <br />
+
+              <span className="italic text-[#C5DDE4]">
+                versão.
+              </span>
+            </motion.h1>
+
+            {/* DESCRIÇÃO */}
+
+            <motion.p
+              initial={fadeUp.initial}
+              animate={fadeUp.animate}
+              transition={{
+                duration: 0.55,
+                delay: 0.3,
+                ease: "easeOut",
+              }}
+              className="
+                mt-2
+                max-w-[320px]
+                text-[11px]
+                leading-[1.4]
+                text-white/90
+
+                sm:max-w-[390px]
+                sm:text-[12.5px]
+              "
+            >
+              Uma experiência odontológica personalizada, unindo tecnologia,
+              precisão e cuidado em cada detalhe.
+            </motion.p>
+
+            {/* BOTÕES */}
+
+            <motion.div
+              initial={fadeUp.initial}
+              animate={fadeUp.animate}
+              transition={{
+                duration: 0.55,
+                delay: 0.4,
+                ease: "easeOut",
+              }}
+              className="
+                mt-3
+                flex
+                flex-col
+                gap-1.5
+
+                sm:flex-row
+                sm:gap-2.5
+              "
+            >
+              <Button
+                href={whatsappUrl}
+                className="w-full sm:w-auto"
+              >
+                Agendar avaliação
+              </Button>
+
+              <Button
+                href="#clinica"
+                variant="secondary"
+                className="
+                  w-full
+                  border-white/20
+                  bg-white/10
+                  text-white
+                  hover:bg-white/20
+                  sm:w-auto
+                "
+              >
+                Conhecer a clínica
+              </Button>
+            </motion.div>
+          </div>
+        </Container>
+      </div>
     </section>
   );
 }

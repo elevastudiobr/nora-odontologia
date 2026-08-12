@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
@@ -7,6 +9,8 @@ interface ButtonProps {
   variant?: "primary" | "secondary";
   className?: string;
   onClick?: () => void;
+  target?: string;
+  rel?: string;
 }
 
 export default function Button({
@@ -15,6 +19,8 @@ export default function Button({
   variant = "primary",
   className = "",
   onClick,
+  target,
+  rel,
 }: ButtonProps) {
   const baseStyles =
     "group inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-medium transition-all duration-300";
@@ -30,6 +36,8 @@ export default function Button({
     <Link
       href={href}
       onClick={onClick}
+      target={target}
+      rel={rel}
       className={`${baseStyles} ${variants[variant]} ${className}`}
     >
       {children}
