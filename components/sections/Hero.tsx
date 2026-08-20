@@ -224,8 +224,9 @@ export default function Hero() {
       <div
         className="
           relative
-          h-[390px]
+          h-[500px]
           w-full
+          sm:h-[530px]
           lg:hidden
         "
       >
@@ -254,50 +255,61 @@ export default function Hero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[58%_center]"
+            className="
+              object-cover
+              object-[62%_center]
+
+              sm:object-[60%_center]
+            "
           />
 
-          {/* Camada geral */}
+          {/* CAMADA GERAL */}
 
           <div className="absolute inset-0 bg-[#123B5D]/5" />
 
-          {/* Degradê inferior */}
+          {/* =================================================
+              DEGRADÊ INFERIOR
+          ================================================== */}
 
           <div
             className="
               absolute
               inset-x-0
               bottom-0
-              h-[76%]
+              h-[72%]
             "
             style={{
               background:
-                "linear-gradient(to top, rgba(7,31,49,0.98) 0%, rgba(7,31,49,0.90) 24%, rgba(7,31,49,0.60) 50%, rgba(7,31,49,0.20) 75%, rgba(7,31,49,0) 100%)",
+                "linear-gradient(to top, rgba(7,31,49,0.98) 0%, rgba(7,31,49,0.90) 24%, rgba(7,31,49,0.62) 50%, rgba(7,31,49,0.18) 76%, rgba(7,31,49,0) 100%)",
             }}
           />
 
-          {/* Degradê lateral */}
+          {/* =================================================
+              DEGRADÊ LATERAL
+          ================================================== */}
 
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(to right, rgba(7,31,49,0.10) 0%, transparent 55%, rgba(7,31,49,0.06) 100%)",
+                "linear-gradient(to right, rgba(7,31,49,0.08) 0%, transparent 55%, rgba(7,31,49,0.04) 100%)",
             }}
           />
 
-          {/* Degradê superior */}
+          {/* =================================================
+              DEGRADÊ SUPERIOR
+          ================================================== */}
 
           <div
             className="
               absolute
               inset-x-0
               top-0
-              h-12
+              h-10
             "
             style={{
               background:
-                "linear-gradient(to bottom, rgba(247,248,246,0.08), transparent)",
+                "linear-gradient(to bottom, rgba(247,248,246,0.06), transparent)",
             }}
           />
         </motion.div>
@@ -313,13 +325,16 @@ export default function Hero() {
             flex
             h-full
             items-end
-            pb-5
-            sm:pb-6
+            pb-7
+
+            sm:pb-8
           "
         >
           <div className="w-full">
 
-            {/* TAG */}
+            {/* =================================================
+                TAG
+            ================================================== */}
 
             <motion.div
               initial={{
@@ -335,7 +350,7 @@ export default function Hero() {
                 delay: 0.12,
                 ease: "easeOut",
               }}
-              className="mb-2"
+              className="mb-2.5"
             >
               <div
                 className="
@@ -376,7 +391,9 @@ export default function Hero() {
               </div>
             </motion.div>
 
-            {/* TÍTULO */}
+            {/* =================================================
+                TÍTULO
+            ================================================== */}
 
             <motion.h1
               initial={fadeUp.initial}
@@ -387,15 +404,15 @@ export default function Hero() {
                 ease: "easeOut",
               }}
               className="
-                max-w-[320px]
+                max-w-[330px]
                 font-display
-                text-[35px]
+                text-[37px]
                 leading-[0.98]
                 tracking-[-0.035em]
                 text-white
 
                 sm:max-w-[390px]
-                sm:text-[42px]
+                sm:text-[44px]
               "
             >
               Seu sorriso,
@@ -408,7 +425,9 @@ export default function Hero() {
               </span>
             </motion.h1>
 
-            {/* DESCRIÇÃO */}
+            {/* =================================================
+                DESCRIÇÃO
+            ================================================== */}
 
             <motion.p
               initial={fadeUp.initial}
@@ -419,21 +438,23 @@ export default function Hero() {
                 ease: "easeOut",
               }}
               className="
-                mt-2
-                max-w-[320px]
-                text-[11px]
-                leading-[1.4]
+                mt-2.5
+                max-w-[330px]
+                text-[11.5px]
+                leading-[1.45]
                 text-white/90
 
                 sm:max-w-[390px]
-                sm:text-[12.5px]
+                sm:text-[13px]
               "
             >
               Uma experiência odontológica personalizada, unindo tecnologia,
               precisão e cuidado em cada detalhe.
             </motion.p>
 
-            {/* BOTÕES */}
+            {/* =================================================
+                BOTÕES
+            ================================================== */}
 
             <motion.div
               initial={fadeUp.initial}
@@ -444,10 +465,10 @@ export default function Hero() {
                 ease: "easeOut",
               }}
               className="
-                mt-3
+                mt-3.5
                 flex
                 flex-col
-                gap-1.5
+                gap-2
 
                 sm:flex-row
                 sm:gap-2.5

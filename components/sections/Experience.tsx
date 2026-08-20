@@ -250,10 +250,12 @@ export default function Experience() {
               </p>
 
               {/* =================================================
-                  ICON
+                  ICON — LEVA PARA CTA
               ================================================== */}
 
-              <div
+              <a
+                href="#agendamento"
+                aria-label={`Agendar avaliação — ${step.title}`}
                 className="
                   hidden
                   h-10
@@ -283,7 +285,7 @@ export default function Experience() {
                     group-hover:translate-x-0.5
                   "
                 />
-              </div>
+              </a>
             </motion.div>
           ))}
         </div>
