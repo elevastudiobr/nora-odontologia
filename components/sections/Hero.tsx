@@ -107,6 +107,7 @@ export default function Hero() {
       <Container className="relative z-10 hidden lg:block">
         <div className="flex min-h-[520px] items-center">
           <div className="w-[50%] max-w-[570px] py-12">
+
             {/* TAG */}
 
             <motion.div
@@ -223,11 +224,11 @@ export default function Hero() {
       <div
         className="
           relative
-          h-[455px]
+          h-[540px]
           w-full
           lg:hidden
 
-          sm:h-[500px]
+          sm:h-[590px]
         "
       >
         {/* =================================================
@@ -272,7 +273,7 @@ export default function Hero() {
               absolute
               inset-x-0
               bottom-0
-              h-[72%]
+              h-[68%]
             "
             style={{
               background:
@@ -317,12 +318,13 @@ export default function Hero() {
             flex
             h-full
             items-end
-            pb-6
+            pb-7
 
-            sm:pb-7
+            sm:pb-8
           "
         >
           <div className="w-full">
+
             {/* TAG */}
 
             <motion.div
@@ -339,7 +341,7 @@ export default function Hero() {
                 delay: 0.12,
                 ease: "easeOut",
               }}
-              className="mb-2.5"
+              className="mb-3"
             >
               <div
                 className="
@@ -391,15 +393,15 @@ export default function Hero() {
                 ease: "easeOut",
               }}
               className="
-                max-w-[340px]
+                max-w-[350px]
                 font-display
-                text-[39px]
+                text-[40px]
                 leading-[0.98]
                 tracking-[-0.035em]
                 text-white
 
-                sm:max-w-[410px]
-                sm:text-[45px]
+                sm:max-w-[430px]
+                sm:text-[47px]
               "
             >
               Seu sorriso,
@@ -424,12 +426,12 @@ export default function Hero() {
               }}
               className="
                 mt-2.5
-                max-w-[340px]
+                max-w-[350px]
                 text-[11.5px]
                 leading-[1.45]
                 text-white/90
 
-                sm:max-w-[410px]
+                sm:max-w-[430px]
                 sm:text-[13px]
               "
             >
