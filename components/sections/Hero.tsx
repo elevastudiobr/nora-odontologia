@@ -107,7 +107,6 @@ export default function Hero() {
       <Container className="relative z-10 hidden lg:block">
         <div className="flex min-h-[520px] items-center">
           <div className="w-[50%] max-w-[570px] py-12">
-
             {/* TAG */}
 
             <motion.div
@@ -224,10 +223,11 @@ export default function Hero() {
       <div
         className="
           relative
-          h-[500px]
+          h-[455px]
           w-full
-          sm:h-[530px]
           lg:hidden
+
+          sm:h-[500px]
         "
       >
         {/* =================================================
@@ -257,9 +257,7 @@ export default function Hero() {
             sizes="100vw"
             className="
               object-cover
-              object-[62%_center]
-
-              sm:object-[60%_center]
+              object-[57%_center]
             "
           />
 
@@ -267,9 +265,7 @@ export default function Hero() {
 
           <div className="absolute inset-0 bg-[#123B5D]/5" />
 
-          {/* =================================================
-              DEGRADÊ INFERIOR
-          ================================================== */}
+          {/* DEGRADÊ INFERIOR */}
 
           <div
             className="
@@ -280,25 +276,21 @@ export default function Hero() {
             "
             style={{
               background:
-                "linear-gradient(to top, rgba(7,31,49,0.98) 0%, rgba(7,31,49,0.90) 24%, rgba(7,31,49,0.62) 50%, rgba(7,31,49,0.18) 76%, rgba(7,31,49,0) 100%)",
+                "linear-gradient(to top, rgba(7,31,49,0.98) 0%, rgba(7,31,49,0.90) 24%, rgba(7,31,49,0.60) 50%, rgba(7,31,49,0.20) 75%, rgba(7,31,49,0) 100%)",
             }}
           />
 
-          {/* =================================================
-              DEGRADÊ LATERAL
-          ================================================== */}
+          {/* DEGRADÊ LATERAL */}
 
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(to right, rgba(7,31,49,0.08) 0%, transparent 55%, rgba(7,31,49,0.04) 100%)",
+                "linear-gradient(to right, rgba(7,31,49,0.10) 0%, transparent 55%, rgba(7,31,49,0.06) 100%)",
             }}
           />
 
-          {/* =================================================
-              DEGRADÊ SUPERIOR
-          ================================================== */}
+          {/* DEGRADÊ SUPERIOR */}
 
           <div
             className="
@@ -325,16 +317,13 @@ export default function Hero() {
             flex
             h-full
             items-end
-            pb-7
+            pb-6
 
-            sm:pb-8
+            sm:pb-7
           "
         >
           <div className="w-full">
-
-            {/* =================================================
-                TAG
-            ================================================== */}
+            {/* TAG */}
 
             <motion.div
               initial={{
@@ -391,9 +380,7 @@ export default function Hero() {
               </div>
             </motion.div>
 
-            {/* =================================================
-                TÍTULO
-            ================================================== */}
+            {/* TÍTULO */}
 
             <motion.h1
               initial={fadeUp.initial}
@@ -404,15 +391,15 @@ export default function Hero() {
                 ease: "easeOut",
               }}
               className="
-                max-w-[330px]
+                max-w-[340px]
                 font-display
-                text-[37px]
+                text-[39px]
                 leading-[0.98]
                 tracking-[-0.035em]
                 text-white
 
-                sm:max-w-[390px]
-                sm:text-[44px]
+                sm:max-w-[410px]
+                sm:text-[45px]
               "
             >
               Seu sorriso,
@@ -425,9 +412,7 @@ export default function Hero() {
               </span>
             </motion.h1>
 
-            {/* =================================================
-                DESCRIÇÃO
-            ================================================== */}
+            {/* DESCRIÇÃO */}
 
             <motion.p
               initial={fadeUp.initial}
@@ -439,12 +424,12 @@ export default function Hero() {
               }}
               className="
                 mt-2.5
-                max-w-[330px]
+                max-w-[340px]
                 text-[11.5px]
                 leading-[1.45]
                 text-white/90
 
-                sm:max-w-[390px]
+                sm:max-w-[410px]
                 sm:text-[13px]
               "
             >
@@ -452,9 +437,7 @@ export default function Hero() {
               precisão e cuidado em cada detalhe.
             </motion.p>
 
-            {/* =================================================
-                BOTÕES
-            ================================================== */}
+            {/* BOTÕES */}
 
             <motion.div
               initial={fadeUp.initial}
@@ -468,7 +451,7 @@ export default function Hero() {
                 mt-3.5
                 flex
                 flex-col
-                gap-2
+                gap-1.5
 
                 sm:flex-row
                 sm:gap-2.5
